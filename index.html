@@ -90,19 +90,9 @@
     .intro { margin: 0 0 17px; font-size: 14.5px; line-height: 1.95; color: #33312c; }
     .contact { margin: 0; font-size: 14.5px; line-height: 1.95; }
     .contact a { overflow-wrap: anywhere; }
-    .research { scroll-margin-top: 28px; }
-    .section-label {
-      margin: 0 0 25px;
-      color: var(--navy);
-      font-size: 16px;
-      font-weight: 600;
-      line-height: 1.6;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-    }
+    .papers-section { scroll-margin-top: 28px; }
+    .papers-section + .papers-section { margin-top: 46px; }
     h2 { margin: 0 0 7px; font-size: 19px; font-weight: 600; line-height: 1.55; color: var(--navy); }
-    h2 + .papers { margin-top: 0; }
-    .subsection-heading { margin: 46px 0 7px; }
     .papers { border-top: 1px solid var(--rule); padding-top: 24px; display: grid; gap: 29px; }
     .paper-title { margin: 0 0 6px; font-size: 17.5px; font-weight: 600; line-height: 1.65; color: var(--navy); }
     .paper-title a { text-decoration: none; }
@@ -139,9 +129,8 @@
       .affiliation { font-size: 13px; }
       .intro { font-size: 13.5px; line-height: 1.95; }
       .contact { font-size: 12px; }
-      .section-label { margin-bottom: 18px; }
+      .papers-section + .papers-section { margin-top: 40px; }
       h2 { font-size: 18px; }
-      .subsection-heading { margin-top: 40px; }
       .paper-title { font-size: 16px; line-height: 1.7; overflow-wrap: anywhere; }
       .coauthors, .paper-note { font-size: 12px; }
       .personal-note { margin-top: 36px; padding-top: 30px; }
@@ -162,7 +151,8 @@
     <header class="topbar">
       <nav aria-label="Main navigation">
         <a class="current" href="#home" aria-current="page">Home</a>
-        <a href="#research">Research</a>
+        <a href="#working-papers">Working Papers</a>
+        <a href="#publications">Publications</a>
       </nav>
     </header>
 
@@ -179,10 +169,9 @@
         </div>
       </section>
 
-      <!-- RESEARCH: Working Papers and Publications -->
-      <section class="research" id="research" aria-labelledby="research-label">
-        <p class="section-label" id="research-label">Research</p>
-        <h2>Working Papers</h2>
+      <!-- WORKING PAPERS -->
+      <section class="papers-section" id="working-papers" aria-labelledby="working-papers-heading">
+        <h2 id="working-papers-heading">Working Papers</h2>
         <div class="papers">
           <article class="paper" aria-labelledby="paper-contracts">
             <h3 class="paper-title" id="paper-contracts">Incomplete Information under Complete Contracts</h3>
@@ -195,8 +184,11 @@
             <p class="coauthors">with <a href="https://econ.hkust.edu.hk/faculty-and-staff/directory/yfong/" target="_blank" rel="noopener noreferrer">Yuk-fai Fong</a>, <a href="https://sites.google.com/a/stonybrook.edu/tingliu/" target="_blank" rel="noopener noreferrer">Ting Liu</a> and <a href="https://econ.hkust.edu.hk/faculty-and-staff/directory/xxmeng/" target="_blank" rel="noopener noreferrer">Xiaoxuan Meng</a></p>
           </article>
         </div>
+      </section>
 
-        <h2 class="subsection-heading">Publications</h2>
+      <!-- PUBLICATIONS -->
+      <section class="papers-section" id="publications" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Publications</h2>
         <div class="papers">
           <article class="paper" aria-labelledby="paper-information">
             <h3 class="paper-title" id="paper-information"><a href="papers/CID.pdf" target="_blank" rel="noopener noreferrer">Coarse Information Design</a></h3>
