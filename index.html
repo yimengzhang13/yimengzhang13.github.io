@@ -101,6 +101,8 @@
       text-transform: uppercase;
     }
     h2 { margin: 0 0 7px; font-size: 19px; font-weight: 600; line-height: 1.55; color: var(--navy); }
+    h2 + .papers { margin-top: 0; }
+    .subsection-heading { margin: 46px 0 7px; }
     .papers { border-top: 1px solid var(--rule); padding-top: 24px; display: grid; gap: 29px; }
     .paper-title { margin: 0 0 6px; font-size: 17.5px; font-weight: 600; line-height: 1.65; color: var(--navy); }
     .paper-title a { text-decoration: none; }
@@ -139,6 +141,7 @@
       .contact { font-size: 12px; }
       .section-label { margin-bottom: 18px; }
       h2 { font-size: 18px; }
+      .subsection-heading { margin-top: 40px; }
       .paper-title { font-size: 16px; line-height: 1.7; overflow-wrap: anywhere; }
       .coauthors, .paper-note { font-size: 12px; }
       .personal-note { margin-top: 36px; padding-top: 30px; }
@@ -176,8 +179,8 @@
         </div>
       </section>
 
-<!-- RESEARCH: Working Papers and Publications -->
-<section class="research" id="research" aria-labelledby="research-label">
+      <!-- RESEARCH: Working Papers and Publications -->
+      <section class="research" id="research" aria-labelledby="research-label">
         <p class="section-label" id="research-label">Research</p>
         <h2>Working Papers</h2>
         <div class="papers">
@@ -202,7 +205,7 @@
           </article>
         </div>
       </section>
-      
+
       <!-- PERSONAL IMAGE AND ORIGINAL CAPTION -->
       <aside class="personal-note" aria-label="A personal note">
         <figure>
